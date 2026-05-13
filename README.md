@@ -1,4 +1,4 @@
-# CricTrainee 🏏
+# CricTrainee
 
 CricTrainee is a Spring Boot backend application for managing cricket academy trainees.  
 It helps store trainee details, manage fees, and perform basic CRUD operations using REST APIs.
